@@ -1,0 +1,25 @@
+[
+  {
+    "id": "sommaroy",
+    "name": "Sommarøy",
+    "bbox": {
+      "s": 69.55,
+      "n": 69.91,
+      "w": 17.2,
+      "e": 18.4
+    },
+    "file": "sommaroy.json.gz",
+    "bytes": 194784078,
+    "tiles": 221,
+    "missing": 0,
+    "created": "2026-12-16T21:44:26.376Z",
+    "attribution": "Tiefendaten und Höhenmodell © Kartverket (CC BY 4.0)",
+    "reliefTiles": 20,
+    "reliefBytes": 13981040,
+    "fineLines": 53210,
+    "fineBytes": 90551083,
+    "fineFaces": 48763,
+    "land": 2255,
+    "download": 45323241
+  }
+]
